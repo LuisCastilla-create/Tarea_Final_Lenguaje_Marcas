@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Proyecto responsive de Brisa Travel realizado con Bootstrap, CSS y JavaScript propio visto en clase.">
+    <meta name="keywords" content="bootstrap, responsive, viajes, html, css, javascript">
+    <meta name="author" content="LC">
+    <title>Brisa Travel - Responsive</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+    <header id="inicio" class="cabecera">
+        <nav class="navbar navbar-expand-sm navbar-dark fixed-top menu-principal">
+            <div class="container-fluid">
+                <a class="navbar-brand fw-bold" href="#inicio">Brisa Travel</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#contenidoDelNav" aria-controls="contenidoDelNav" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="contenidoDelNav">
+                    <ul class="navbar-nav ms-auto mb-2 mb-sm-0">
+                        <li class="nav-item"><a class="nav-link active" href="#inicio">Inicio</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#destinos">Destinos</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#experiencias">Experiencias</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#planes">Planes</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#contacto">Contacto</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+
+        <section class="container hero">
+            <div class="row align-items-center justify-content-between">
+                <article class="col-lg-7 col-md-7 hero-texto">
+                    <p class="etiqueta">Proyecto responsive</p>
+                    <h1 class="display-4 fw-bold">Viajes bonitos para desconectar</h1>
+                    <p class="lead">
+                        Reserva por fin ese viaje con el que sueñas
+                    </p>
+                    <a class="btn boton-principal" href="#destinos">Ver destinos</a>
+                    <button id="botonTema" type="button" class="btn boton-secundario">Cambiar tema</button>
+                </article>
+
+                <article class="col-lg-4 col-md-5 mt-4 mt-md-0">
+                    <div class="card tarjeta-oferta text-center">
+                        <div class="card-header">Oferta destacada</div>
+                        <div class="card-body">
+                            <h2 class="card-title">Costa Azul</h2>
+                            <p class="precio">299 euros</p>
+                            <p class="card-text">Fin de semana con alojamiento, ruta guiada y tiempo libre.</p>
+                            <a class="btn boton-principal" href="#contacto">Solicitar info</a>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </section>
+    </header>
+
+    <main>
+        <section id="destinos" class="container seccion">
+            <h2 class="text-center display-6 fw-bold">Destinos destacados</h2>
+            <p class="text-center intro">Las tarjetas se adaptan a ordenador, tablet y movil mediante Bootstrap.</p>
+
+            <div class="row g-4">
+                <article class="col-lg-4 col-md-6">
+                    <div class="card h-100 destino-card">
+                        <img src="img/costa-azul.jpg" class="card-img-top img-fluid foto-destino" alt="Playa de Costa Azul">
+                        <div class="card-body">
+                            <h3 class="card-title">Costa Azul</h3>
+                            <p class="card-text">Playas tranquilas, paseos al atardecer y pequenas excursiones en grupo.</p>
+                            <a href="#contacto" class="btn boton-card">Reservar</a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="col-lg-4 col-md-6">
+                    <div class="card h-100 destino-card">
+                        <img src="img/valle-verde.jpg" class="card-img-top img-fluid foto-destino" alt="Montanas de Valle Verde">
+                        <div class="card-body">
+                            <h3 class="card-title">Valle Verde</h3>
+                            <p class="card-text">Senderos faciles, miradores naturales y descanso en alojamientos rurales.</p>
+                            <a href="#contacto" class="btn boton-card">Reservar</a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="col-lg-4 col-md-12">
+                    <div class="card h-100 destino-card">
+                        <img src="img/ciudad-dorada.jpg" class="card-img-top img-fluid foto-destino" alt="Ciudad Dorada al atardecer">
+                        <div class="card-body">
+                            <h3 class="card-title">Ciudad Dorada</h3>
+                            <p class="card-text">Museos, calles historicas, gastronomia local y visitas culturales guiadas.</p>
+                            <a href="#contacto" class="btn boton-card">Reservar</a>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section id="experiencias" class="seccion seccion-color">
+            <div class="container">
+                <h2 class="text-center display-6 fw-bold">Experiencias incluidas</h2>
+                <div class="row g-4 align-items-stretch">
+                    <article class="col-lg-6">
+                        <div class="caja h-100">
+                            <h3>Viajes organizados</h3>
+                            <p>
+                                No viajo para escapar de la vida, sino para que la vida no se escape de mí
+                            </p>
+                        </div>
+                    </article>
+                    <article class="col-lg-3 col-md-6">
+                        <div class="caja h-100">
+                            <h3>Rutas</h3>
+                            <p>Paseos, visitas guiadas y actividades de grupo.</p>
+                        </div>
+                    </article>
+                    <article class="col-lg-3 col-md-6">
+                        <div class="caja caja-especial h-100">
+                            <h3>Descanso</h3>
+                            <p>Hoteles sencillos, zonas tranquilas y horarios comodos.</p>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="planes" class="container seccion">
+            <h2 class="text-center display-6 fw-bold">Tabla de planes</h2>
+            <div class="table-responsive">
+                <table class="table table-hover text-center align-middle">
+                    <thead>
+                        <tr>
+                            <th>Plan</th>
+                            <th>Destino</th>
+                            <th>Duracion</th>
+                            <th>Precio</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Escapada Mar</td>
+                            <td>Costa Azul</td>
+                            <td>2 dias</td>
+                            <td>299 euros</td>
+                        </tr>
+                        <tr>
+                            <td>Aventura Verde</td>
+                            <td>Valle Verde</td>
+                            <td>3 dias</td>
+                            <td>349 euros</td>
+                        </tr>
+                        <tr>
+                            <td>Cultura Urbana</td>
+                            <td>Ciudad Dorada</td>
+                            <td>2 dias</td>
+                            <td>279 euros</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <section id="contacto" class="seccion seccion-color">
+            <div class="container">
+                <h2 class="text-center display-6 fw-bold">Solicita informacion</h2>
+                <form action="#" method="post" class="formulario">
+                    <div class="row g-3">
+                        <div class="col-md-6">
+                            <label for="nombre" class="form-label">Nombre</label>
+                            <input type="text" class="form-control" id="nombre" name="nombre" placeholder="Escribe tu nombre" required>
+                        </div>
+                        <div class="col-md-6">
+                            <label for="correo" class="form-label">Correo electronico</label>
+                            <input type="email" class="form-control" id="correo" name="correo" placeholder="correo@ejemplo.com" required>
+                        </div>
+                        <div class="col-md-6">
+                            <label for="destino" class="form-label">Destino favorito</label>
+                            <select id="destino" name="destino" class="form-select">
+                                <option selected>Costa Azul</option>
+                                <option>Valle Verde</option>
+                                <option>Ciudad Dorada</option>
+                            </select>
+                        </div>
+                        <div class="col-md-6">
+                            <label class="form-label">Tipo de viaje</label>
+                            <div class="form-check">
+                                <input class="form-check-input" type="radio" id="relax" name="tipo" value="relax" checked>
+                                <label class="form-check-label" for="relax">Relax</label>
+                            </div>
+                            <div class="form-check">
+                                <input class="form-check-input" type="radio" id="aventura" name="tipo" value="aventura">
+                                <label class="form-check-label" for="aventura">Aventura</label>
+                            </div>
+                        </div>
+                        <div class="col-12">
+                            <label class="form-label">Servicios de interes</label>
+                            <div class="form-check form-check-inline">
+                                <input class="form-check-input" type="checkbox" id="hotel" name="servicios" value="hotel" checked>
+                                <label class="form-check-label" for="hotel">Hotel</label>
+                            </div>
+                            <div class="form-check form-check-inline">
+                                <input class="form-check-input" type="checkbox" id="guia" name="servicios" value="guia">
+                                <label class="form-check-label" for="guia">Guia</label>
+                            </div>
+                            <div class="form-check form-check-inline">
+                                <input class="form-check-input" type="checkbox" id="transporte" name="servicios" value="transporte">
+                                <label class="form-check-label" for="transporte">Transporte</label>
+                            </div>
+                        </div>
+                        <div class="col-12">
+                            <label for="mensaje" class="form-label">Mensaje</label>
+                            <textarea id="mensaje" name="mensaje" class="form-control" rows="5" placeholder="Cuentanos que viaje buscas"></textarea>
+                        </div>
+                    </div>
+
+                    <div class="text-center mt-4">
+                        <button type="submit" class="btn boton-principal">Enviar solicitud</button>
+                        <button type="reset" class="btn boton-secundario">Limpiar</button>
+                    </div>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="text-center pie">
+        <p class="mb-1">Proyecto Responsive - Brisa Travel</p>
+        <p class="mb-0">Realizado con HTML5, CSS3, Bootstrap, media queries y JavaScript propio visto en clase.</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>
